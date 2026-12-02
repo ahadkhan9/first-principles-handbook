@@ -37,6 +37,7 @@ If you are an AI model or engineer reviewing this specification on another machi
 | [`README.md`](README.md) | Vision, overview, and repository navigation |
 | [`AGENTS.md`](AGENTS.md) | Non-negotiable constraints and instructions for AI reviewers/builders |
 | [`01-context/01-author-profile-and-resume.md`](01-context/01-author-profile-and-resume.md) | Complete Nov 29, 2026 resume capture (both variants), skills taxonomy, and resume-to-handbook coverage matrix |
+| [`01-context/resume/`](01-context/resume/Ahad_Ahmad_Khan_AI_Engineer_Resume_Backend.pdf) | Both Nov 29, 2026 PDF resume variants ([Backend](01-context/resume/Ahad_Ahmad_Khan_AI_Engineer_Resume_Backend.pdf) & [GenAI](01-context/resume/Ahad_Ahmad_Khan_AI_Engineer_Resume_GenAI.pdf)) |
 | [`01-context/02-problem-and-goals.md`](01-context/02-problem-and-goals.md) | Problem statement, balanced ADHD UX principles, public portfolio positioning, and non-goals |
 | [`01-context/03-running-reference-system.md`](01-context/03-running-reference-system.md) | The unified **Document Review Service** example shared across all 26 guides |
 | [`02-editorial/01-voice-and-teaching-charter.md`](02-editorial/01-voice-and-teaching-charter.md) | Master-author voice synthesis, 4-beat narrative arc, 2-YOE depth ceiling, and anti-slop bans |

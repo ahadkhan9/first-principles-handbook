@@ -21,7 +21,11 @@
 
 ## 2. Canonical Nov 29, 2026 Resume Capture
 
-Two tailored variants of the November 29, 2026 resume exist locally (one emphasizing **Distributed LLM Backends, Async FastAPI & Cloud Systems**, and one emphasizing **Production LLM Systems, RAG, Agents & Cloud APIs**). Both share the exact same underlying experience, projects, and skill set. Below is the complete union captured verbatim in structure.
+Two tailored PDF variants of the November 29, 2026 resume are included in this repository:
+- [`resume/Ahad_Ahmad_Khan_AI_Engineer_Resume_Backend.pdf`](resume/Ahad_Ahmad_Khan_AI_Engineer_Resume_Backend.pdf) — *Distributed LLM Backends, Async FastAPI & Cloud Systems* emphasis
+- [`resume/Ahad_Ahmad_Khan_AI_Engineer_Resume_GenAI.pdf`](resume/Ahad_Ahmad_Khan_AI_Engineer_Resume_GenAI.pdf) — *Production LLM Systems, RAG, Agents & Cloud APIs* emphasis
+
+Both share the exact same underlying experience, projects, and skill set. Below is the complete union captured verbatim in structure.
 
 ### Headlines & Summaries
 
